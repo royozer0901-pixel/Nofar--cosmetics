@@ -2,14 +2,14 @@
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="theme-color" content="#33091a"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%235a1a2e%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-family=%27Georgia,serif%27 font-size=%2738%27 text-anchor=%27middle%27 fill=%27%23e5b8a6%27%3EN%3C/text%3E%3C/svg%3E"><link rel="apple-touch-icon" href="icon.png"><meta name="apple-mobile-web-app-title" content="נופר"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nofar Cosmetics | טיפולי פנים באזור המרכז</title>
 <!-- תצוגה מקדימה בשיתוף (וואטסאפ, פייסבוק). אם עוברים לדומיין אחר, מחליפים את הכתובת בשורות האלה -->
-<link rel="canonical" href="https://royozer0901-pixel.github.io/karin-cosmetics/">
+<link rel="canonical" href="https://royozer0901-pixel.github.io/Nofar--cosmetics/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="Nofar Cosmetics">
-<meta property="og:url" content="https://royozer0901-pixel.github.io/karin-cosmetics/">
+<meta property="og:url" content="https://royozer0901-pixel.github.io/Nofar--cosmetics/">
 <meta property="og:title" content="Nofar Cosmetics | טיפולי פנים באזור המרכז">
 <meta property="og:description" content="טיפולי פנים, טיפול באקנה, פילינג וטיפול בצלקות באזור המרכז. קביעת תור ישר מהאתר, ומוצרי טיפוח לבית.">
-<meta property="og:image" content="https://royozer0901-pixel.github.io/karin-cosmetics/og.jpg">
+<meta property="og:image" content="https://royozer0901-pixel.github.io/Nofar--cosmetics/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="NOFAR Cosmetics, טיפולי פנים ומוצרי טיפוח">
@@ -318,7 +318,7 @@ const P=[{k:'סבונים',n:'סבון קלנדולה',e:'Calendula',i:IMG[0],p:
 // חוות דעת אמיתיות בלבד, באישור הלקוחה. לדוגמה: {x:'הטקסט',n:'שם פרטי',t:'סוג הטיפול',s:5}
 const R=[];
 const $=i=>document.getElementById(i),il=n=>n.toLocaleString('he-IL')+'\u00a0₪',esc=x=>String(x).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-let S={t:null,d:null,h:null,f:'הכול',po:'karin',o:{nm:'',ph:'',em:'',ct:'',st:'',nt:'',dl:'pickup'},cart:{},nm:'',ph:'',nt:''};
+let S={t:null,d:null,h:null,f:'הכול',po:'nofar',o:{nm:'',ph:'',em:'',ct:'',st:'',nt:'',dl:'pickup'},cart:{},nm:'',ph:'',nt:''};
 const days=[];for(let i=1;days.length<12;i++){const x=new Date();x.setHours(12,0,0,0);x.setDate(x.getDate()+i);if(x.getDay()!==6)days.push({id:x.getFullYear()+'-'+(x.getMonth()+1)+'-'+x.getDate(),w:x.getDay(),l:['ראשון','שני','שלישי','רביעי','חמישי','שישי'][x.getDay()],s:x.getDate()+'.'+(x.getMonth()+1)})}
 let BUSY=[],calOk=false,HRS=null,AUTO=false,CLOSED={},WAITON=false,WLD={};
 const setMode=a=>{AUTO=!!a;$('bk').textContent=AUTO?'קביעת התור':'שליחת בקשה לתור';
@@ -351,7 +351,7 @@ const draw=()=>{
  $('pg').innerHTML=P.map((p,i)=>S.f!=='הכול'&&S.f!==p.k?'':`<article><div class="zm"><img src="${p.i}" alt="הדמיה של ${p.n}" width="640" height="640" loading="lazy"></div><span class="en" dir="ltr" lang="en">${p.e}</span><h3>${p.n}</h3><p>${p.d}</p><div class="buy"><b>${il(p.p)}</b>${S.cart[i]?qty(i,S.cart[i]):`<button type="button" class="b o add" data-q="${i}" data-n="1" aria-label="הוספה לסל: ${p.n}">הוספה לסל</button>`}</div></article>`).join('');
  const c=items(),n=count();$('ce').hidden=c.length>0;$('cf').hidden=!c.length;
  $('cl').innerHTML=c.map(([i,k])=>`<li><img src="${P[i].i}" alt="" width="72" height="72"><div><b>${P[i].n}</b><div class="li"><span>${il(P[i].p*k)}</span>${qty(i,k)}</div></div></li>`).join('');
- $('cs').textContent=il(total());$('pok').innerHTML=chip('po','site','תשלום באתר',S.po==='site','עכשיו, בכרטיס אשראי')+chip('po','karin','תשלום מול נופר',S.po==='karin','באיסוף עצמי בלבד');$('dn').textContent=S.po==='site'?'בשלב הבא בוחרים איסוף עצמי או משלוח, ומשלמים באשראי כאן באתר.':'תשלום מול נופר אפשרי רק באיסוף עצמי מהקליניקה. למשלוח, בחרו תשלום באתר.';$('os').textContent=S.po==='site'?'המשך להזמנה':'שליחת ההזמנה בוואטסאפ';$('oc').hidden=S.po==='site';if(c.length)$('os').href=wa(orderMsg());
+ $('cs').textContent=il(total());$('pok').innerHTML=chip('po','site','תשלום באתר',S.po==='site','עכשיו, בכרטיס אשראי')+chip('po','nofar','תשלום מול נופר',S.po==='nofar','באיסוף עצמי בלבד');$('dn').textContent=S.po==='site'?'בשלב הבא בוחרים איסוף עצמי או משלוח, ומשלמים באשראי כאן באתר.':'תשלום מול נופר אפשרי רק באיסוף עצמי מהקליניקה. למשלוח, בחרו תשלום באתר.';$('os').textContent=S.po==='site'?'המשך להזמנה':'שליחת ההזמנה בוואטסאפ';$('oc').hidden=S.po==='site';if(c.length)$('os').href=wa(orderMsg());
  $('cn').hidden=!n;$('cn').textContent=n;$('mc').textContent=n?'הסל ('+n+')':'הסל';sum()};
 const sum=()=>{const d=days.find(x=>x.id===S.d);$('sm').innerHTML=[['סוג טיפול',S.t===null?'טרם נבחר':T[S.t].n],['מחיר',S.t===null?'–':il(T[S.t].p)],['תאריך',d?'יום '+d.l+', '+d.s:'טרם נבחר'],['שעה מועדפת',S.h||'טרם נבחרה']].map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');$('be').textContent='';if(!missing())$('bs').href=wa(bookMsg())};
 const copy=async(b,t)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);try{await navigator.clipboard.writeText(t);b.textContent='הועתק'}catch{b.textContent='ההעתקה נחסמה'}setTimeout(()=>b.textContent=o,2000)};
@@ -413,18 +413,18 @@ const dets=()=>{$('odl').innerHTML=chip('dl','pickup','איסוף עצמי',S.o.
 const lines=()=>items().map(([i,n])=>[P[i].n+' × '+n,il(P[i].p*n)]).concat(S.o.dl==='ship'?[['משלוח',il(SHIP)]]:[['איסוף עצמי','ללא עלות']]);
 const payUrl=()=>{const u=PAY.shop;if(!u)return '';const q=new URLSearchParams({sum:grand(),description:'הזמנה מ-Nofar Cosmetics: '+items().map(([i,n])=>P[i].n+' × '+n).join(', '),full_name:S.o.nm.trim(),phone:S.o.ph.trim(),email:S.o.em.trim()});return u+(u.includes('?')?'&':'?')+q};
 const go=n=>{if(n===2)dets();if(n===3){$('osl').innerHTML=lines().map(r=>`<li><span>${esc(r[0])}</span><span>${r[1]}</span></li>`).join('');$('ost2').textContent=il(grand());$('pdis').textContent='תשלום '+il(grand());const u=payUrl();$('ppon').hidden=!u;$('ppoff').hidden=!!u;if(u&&$('pfr').dataset.u!==u){$('pfr').src=u;$('pfr').dataset.u=u;$('pnw').href=u}
-  try{localStorage.setItem('karin-last-order',JSON.stringify({l:lines(),t:grand(),dl:S.o.dl,nm:S.o.nm,ts:Date.now()}))}catch{}}view(n)};
+  try{localStorage.setItem('nofar-last-order',JSON.stringify({l:lines(),t:grand(),dl:S.o.dl,nm:S.o.nm,ts:Date.now()}))}catch{}}view(n)};
 $('v2').addEventListener('submit',e=>{e.preventDefault();const m=oMiss();$('oe').textContent=m;if(!m)go(3)});
 dr.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)});
 for(const el of document.querySelectorAll('[data-o]'))el.addEventListener('input',()=>{S.o[el.dataset.o]=el.value;$('oe').textContent=''});
 $('tyc').addEventListener('click',()=>{dr.close();view(1)});dr.addEventListener('close',()=>{if(!$('v4').hidden)view(1)});
-const thanks=()=>{let d=null;try{d=JSON.parse(localStorage.getItem('karin-last-order'))}catch{}S.cart={};draw();
+const thanks=()=>{let d=null;try{d=JSON.parse(localStorage.getItem('nofar-last-order'))}catch{}S.cart={};draw();
  $('tyt').textContent=d?(d.dl==='ship'?'התשלום עבר בהצלחה. נופר תיצור קשר לתיאום המשלוח.':'התשלום עבר בהצלחה. נופר תעדכן כשההזמנה מוכנה לאיסוף.'):'התשלום עבר בהצלחה. נופר תיצור איתך קשר בקרוב.';
  $('tyl').innerHTML=d?d.l.map(r=>`<li><span>${esc(r[0])}</span><span>${esc(r[1])}</span></li>`).join('')+`<li><span>סה״כ ששולם</span><span>${il(+d.t)}</span></li>`:'';$('tyd').innerHTML=txd(d);view(4);openCart()};
 const txd=d=>{const tel=(document.querySelector('a[href^="tel:"]')||{}).textContent||'',dt=new Date(d&&d.ts||Date.now()).toLocaleDateString('he-IL');
  return `<h4>פרטי העסקה</h4><p>תאריך ההזמנה: ${dt}</p><p>המוכרת: נופר קוסמטיקה, ${bz('owner','שם מלא')}, עוסק מורשה ${bz('vat','מספר עוסק')}, ${bz('address','כתובת העסק')}. טלפון <span dir="ltr">${esc(tel)}</span>, אימייל ${bz('email','כתובת אימייל')}.</p><p>אספקה: ${d&&d.dl==='ship'?`משלוח עד הבית תוך ${bz('shipDays','מספר')} ימי עסקים מאישור ההזמנה.`:`איסוף עצמי מ${bz('pickup','כתובת האיסוף')}, בתיאום מראש בוואטסאפ.`}</p><p>תשלום: בכרטיס אשראי באתר, דרך ${bz('processor','שם חברת הסליקה')}. חשבונית מס/קבלה תישלח לאימייל שמסרת. המחירים כוללים מע״מ.</p><p>ביטול: אפשר לבטל תוך 14 ימים מיום קבלת המוצר, בהודעה בכתב בוואטסאפ או באימייל. בביטול שלא בגלל פגם ינוכו דמי ביטול של 5% ממחיר העסקה או 100 ₪, הנמוך מביניהם. הכסף יוחזר תוך 14 ימים מקבלת הודעת הביטול.</p><button class="ln" type="button" data-legal="terms">לתקנון המלא</button>`};
 // מידע מובנה לגוגל: סוג העסק, שעות ושירותים
-try{const ld={'@context':'https://schema.org','@type':'BeautySalon',name:'Nofar Cosmetics – נופר קוסמטיקה',description:'טיפולי פנים, טיפול באקנה, פילינג וטיפול בצלקות באזור המרכז. קביעת תור ישר מהאתר, ומוצרי טיפוח לבית.',url:'https://royozer0901-pixel.github.io/karin-cosmetics/',image:'https://royozer0901-pixel.github.io/karin-cosmetics/og.jpg',telephone:'+'+WHATSAPP,priceRange:'₪₪',areaServed:'אזור המרכז',
+try{const ld={'@context':'https://schema.org','@type':'BeautySalon',name:'Nofar Cosmetics – נופר קוסמטיקה',description:'טיפולי פנים, טיפול באקנה, פילינג וטיפול בצלקות באזור המרכז. קביעת תור ישר מהאתר, ומוצרי טיפוח לבית.',url:'https://royozer0901-pixel.github.io/Nofar--cosmetics/',image:'https://royozer0901-pixel.github.io/Nofar--cosmetics/og.jpg',telephone:'+'+WHATSAPP,priceRange:'₪₪',areaServed:'אזור המרכז',
  address:Object.assign({'@type':'PostalAddress',addressCountry:'IL'},BIZ.address?{streetAddress:BIZ.address}:{addressRegion:'מחוז המרכז'}),
  openingHoursSpecification:[{'@type':'OpeningHoursSpecification',dayOfWeek:['Sunday','Monday','Tuesday','Wednesday','Thursday'],opens:'09:00',closes:'19:00'},{'@type':'OpeningHoursSpecification',dayOfWeek:'Friday',opens:'09:00',closes:'13:00'}],
  hasOfferCatalog:{'@type':'OfferCatalog',name:'טיפולים',itemListElement:T.map(t=>({'@type':'Offer',price:t.p,priceCurrency:'ILS',itemOffered:{'@type':'Service',name:t.n,description:t.d}}))}};
